@@ -1,2 +1,44 @@
-Note: I plan to work with Shrivas Raghavan on this project (2 person project)
+Note: This is a two person project between Shrivas Raghavan and Siddarth Malapati
 
+For our project, we want to utilize Haskell to create a metric/statistic that 
+quantifies a basketball player’s impact using data analysis. Essentially, our goal 
+is to use publicly available data from sources like Basketball Reference to create 
+a data pipelining model that determines a player’s impact and efficiency.
+
+An “easy” project goal would likely include familiarizing ourselves with parsers 
+and available Haskell library tools for data analysis, and using these tools to 
+create a simple data pipelining model that performs some sort of computation on 
+our parsed data to generate a holistic metric/result.
+
+A “medium” level project goal would build on the easy foundation, but would 
+include a more in depth analysis. For example, in addition to performing 
+computations on our data, we would compare our results with other advanced 
+statistics that aim to quantify player impact and use this comparison to 
+identify our model’s shortcomings and improve them. Essentially, we want our 
+model to be good, not just be a model.
+
+Finally, a “challenging” project goal would do all the things previously 
+mentioned, but in addition to quantifying impact, our model would compare 
+players’ statistical profiles and find similar players for reference. 
+This could include comparing the profiles of various professional players, 
+but also comparing college players with professional players, and determining 
+which profiles tend to scale the best from college to the NBA. Like in the 
+medium level, this comparison functionality should be iterated on until our 
+results are as accurate as possible. 
+
+Since we have not gone over much data analysis in class thus far, we will have 
+to learn more about Haskell’s various statistical libraries. This includes 
+understanding how to create regression models and interpret these models 
+within the constraints of Haskell. After doing some preliminary research, 
+we have found various textbooks/guides as well as Haskell libraries tailored 
+to the type of analysis we would like to perform (some of these resources 
+can be found here: 
+https://github.com/krispo/awesome-haskell?tab=readme-ov-file#data-science). 
+Beyond data analysis, we will also need to learn how to effectively parse 
+our data. The textbook includes multiple chapters on parsing, so we will 
+likely utilize those chapters/lectures in our project implementation. 
+
+Our inspiration for this project came from our shared interest in basketball 
+and data analysis. With the recent rise of advanced basketball statistics 
+like RAPTOR and LEBRON, we thought it would be interesting to create our own 
+metric that we could use in our various basketball-related debates.
